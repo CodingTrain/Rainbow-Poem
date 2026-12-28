@@ -1,4 +1,11 @@
-﻿# Rainbow-Poem
+# Rainbow Poem — Git and GitHub Practice
+
+This is a learning fork of [The Coding Train's Rainbow-Poem](https://github.com/CodingTrain/Rainbow-Poem), a community practice repository for learning Git, branching, forking, cloning and pull requests.
+
+The repository contains poem contributions in many languages. No installation or application runtime is required. Original community contributions are preserved below.
+
+## Original community README
+
 <p><strong>This is a training repo for my rainbow poem.
 You'll definitely love it!!
 
